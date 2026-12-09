@@ -1,0 +1,15 @@
+{"emoji": "😃", "examples": ["テスト勉強終わった😃", "コンビニに寄れた😃", "美味しいケーキ食べれた😃"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😄", "examples": ["今日はなんだかウキウキする😄", "いいことがありそうだね😄", "笑顔で過ごしたいな😄"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😁", "examples": ["待ち合わせ、時間通りで嬉しい😁", "美味しいケーキ、最高に楽しい😁", "友達との会話、ずっとニヤけてる😁"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "🙂", "examples": ["楽しかったよ🙂", "ありがとう🙂", "頑張るよ🙂"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "🙃", "examples": ["まぁ、いいか🙃", "冗談だって🙃", "あーあ🙃"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "🤩", "examples": ["ケーキ、絶対これ食べたい！🤩", "旅行先で出会った星空、最高！🤩", "プレゼント開けてわーい！🤩"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😗", "examples": ["デート楽しかった😗", "大好きって伝える😗", "また会えるのが嬉しい😗"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😚", "examples": ["美味しかったです😚", "また会えるね😚", "大好きですよ😚"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😙", "examples": ["楽しいパーティーだったね😙", "LINEしておくね😙", "また会おうね😙"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😛", "examples": ["べろっと出してみた😛", "そんな冗談、信じないよ😛", "甘いの、全部食べるね😛"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😜", "examples": ["冗談だって、真顔で言うと逆に怪しいよ😜", "べーっ、冗談だから許してよ😜", "ウィンクしながら言うと、さらに楽しくなる😜"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "🤪", "examples": ["そんなこと、ふざけて言って🤪", "あんた、ほんとにふざけてる🤪", "その発想、ふざけてる🤪"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "😝", "examples": ["味見した😝", "べろだしちゃった😝", "わーい食べた😝"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "🤑", "examples": ["給料日だから少し贅沢しようかな🤑", "コンビニでお得に買い物してきます🤑", "抽選会で当たるといいな🤑"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}
+{"emoji": "🤭", "examples": ["おっと、言っちゃった🤭", "くすくす笑って🤭", "内緒にするね🤭"], "source": "openmdw-nemotron-3.5-lightning", "model": "nvidia/nemotron-3.5-lightning:free", "license": "OpenMDW-1.1"}

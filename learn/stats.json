@@ -1,0 +1,10 @@
+{
+  "emoji_rows": 5001,
+  "kaomoji_rows": 734,
+  "manual_example_rows": 0,
+  "synthetic_example_rows": 45,
+  "text_to_emoji_train": 28523,
+  "text_to_emoji_eval": 3436,
+  "emoji_to_label": 5001,
+  "reading_to_emoji": 6357
+}
