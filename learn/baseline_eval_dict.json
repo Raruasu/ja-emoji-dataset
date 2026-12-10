@@ -1,0 +1,9 @@
+{
+  "method": "label-dictionary retrieval over all 5001 emoji (name > reading > keyword, fewer keywords first)",
+  "note": "eval split is by emoji (eval emoji never appear in train), so a train-only dictionary scores 0% by construction; this retrieval baseline is the meaningful yardstick",
+  "eval_rows": 3430,
+  "candidate_coverage": 0.9825,
+  "candidate_recall": 0.9778,
+  "top1_correct": 839,
+  "top1_accuracy": 0.2446
+}

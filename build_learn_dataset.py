@@ -63,6 +63,20 @@ def main():
     kaomoji_rows = load_jsonl(BASE / "kaomoji_clean.jsonl")
     manual_rows = load_jsonl(BASE / "context_examples_manual.jsonl")
     synthetic_rows = load_jsonl(BASE / "context_examples_synthetic_openmdw.jsonl")
+    muse_rows = load_jsonl(BASE / "context_examples_muse.jsonl")
+    # ラウンド制: context_examples_muse_r<N>.jsonl があればすべて取り込む
+    import glob as _glob
+    for extra in sorted(_glob.glob(str(BASE / "context_examples_muse_r*.jsonl"))):
+        muse_rows += load_jsonl(Path(extra))
+
+    # Muse 例文: source が muse-manual のものだけ許可する (別レイヤーとして分離)
+    muse_by_emoji = {}
+    for r in muse_rows:
+        if r.get("source") != "muse-manual":
+            sys.exit(f"中止: muse レイヤーに想定外の source があります: {r.get('source')}")
+        key = r.get("emoji") or r.get("char")
+        for ex in r.get("examples", []):
+            muse_by_emoji.setdefault(key, []).append(ex)
 
     # 合成例文: OpenMDW-1.1 の蒸留可能モデル由来のみ許可する
     synthetic_by_emoji = {}
@@ -125,6 +139,13 @@ def main():
                 "output": emoji,
                 "source_field": "synthetic_example",
             })
+        for ex in muse_by_emoji.get(emoji, []):
+            bucket.append({
+                "task": "text_to_emoji",
+                "input": ex,
+                "output": emoji,
+                "source_field": "muse_example",
+            })
 
         label_rows.append({
             "task": "emoji_to_label",
@@ -156,6 +177,13 @@ def main():
                 "output": kao,
                 "source_field": "manual_example",
             })
+        for ex in muse_by_emoji.get(kao, []):
+            bucket.append({
+                "task": "text_to_kaomoji",
+                "input": ex,
+                "output": kao,
+                "source_field": "muse_example",
+            })
 
     def dump(name, rows):
         with open(OUT / name, "w", encoding="utf-8") as f:
@@ -176,6 +204,7 @@ def main():
         "kaomoji_rows": len(kaomoji_rows),
         "manual_example_rows": sum(len(v) for v in manual_by_emoji.values()),
         "synthetic_example_rows": sum(len(v) for v in synthetic_by_emoji.values()),
+        "muse_example_rows": sum(len(v) for v in muse_by_emoji.values()),
         "text_to_emoji_train": len(train),
         "text_to_emoji_eval": len(eval_),
         "emoji_to_label": len(label_rows),

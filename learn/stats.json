@@ -3,8 +3,9 @@
   "kaomoji_rows": 734,
   "manual_example_rows": 0,
   "synthetic_example_rows": 45,
-  "text_to_emoji_train": 28523,
-  "text_to_emoji_eval": 3436,
+  "muse_example_rows": 51615,
+  "text_to_emoji_train": 74891,
+  "text_to_emoji_eval": 8683,
   "emoji_to_label": 5001,
   "reading_to_emoji": 6357
 }

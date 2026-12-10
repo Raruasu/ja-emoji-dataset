@@ -32,7 +32,21 @@
   （出力を他モデルの学習に使うことを作者が明示許可）として登録されています。
 - 調査の経緯は `docs/LICENSE_RESEARCH_NEMOTRON.md` に記録しています。
 
-## 4. 含まないもの
+## 4. Muse 例文レイヤー
+
+- `context_examples_muse.jsonl`、`context_examples_muse_r2.jsonl`、
+  `context_examples_muse_r3.jsonl` の例文は、Meta の Muse（Muse Spark）で
+  生成したものです。各行に `source: "muse-manual"` と
+  `model: "Muse Spark"` を明記しています。
+- 2026-12-10 に Muse 補足規約（2026-11-17 適用）と Meta AI 規約（2026-05-13
+  適用）を全文確認しました。Anthropic の規約にあるような「出力を使って競合
+  する AI/ML 製品を開発すること」の禁止条項は、どちらの規約にも見当たりま
+  せんでした。ただし、学習利用を明示的に許可する条項もありません。
+  本レイヤーはこの確認に基づく実務判断として収録しています。
+- 出自をファイルと行の両方で分離してあるため、将来規約の解釈が変わった
+  場合でも、このレイヤーだけを除外できます。
+
+## 5. 含まないもの
 
 - SNS や Web からのスクレイピングによる文は含みません。
 - 利用規約上、出力の学習利用が制限される LLM（Anthropic Claude 等）の
