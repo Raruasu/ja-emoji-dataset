@@ -188,7 +188,7 @@ def main():
     def dump(name, rows):
         with open(OUT / name, "w", encoding="utf-8") as f:
             for r in rows:
-                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+                f.write(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n")
 
     dump("text_to_emoji_train.jsonl", train)
     dump("text_to_emoji_eval.jsonl", eval_)

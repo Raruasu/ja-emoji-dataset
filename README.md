@@ -38,7 +38,7 @@ v0.1 では 15 絵文字分しかなかった生成例文を、絵文字 5,001 �
 
 | ファイル | 件数 | 内容 |
 |---|---|---|
-| `text_to_emoji_train.jsonl` | 74,891 | 語句（名前・キーワード・読み）および例文 → 絵文字 |
+| `text_to_emoji_train.jsonl` ＋ `_part2` ＋ `_part3` | 74,891 | 語句（名前・キーワード・読み）および例文 → 絵文字。GitHub の都合で3ファイルに分割して置いています。結合すれば `build_learn_dataset.py` の出力と一致します: `cat learn/text_to_emoji_train.jsonl learn/text_to_emoji_train_part2.jsonl learn/text_to_emoji_train_part3.jsonl` |
 | `text_to_emoji_eval.jsonl` | 8,683 | 同上（評価用） |
 | `emoji_to_label.jsonl` | 5,001 | 絵文字 → 名前・キーワード・読み・カテゴリ |
 | `reading_to_emoji.csv` | 6,357 | 読み,絵文字,名前（IME 辞書形式の素案） |
